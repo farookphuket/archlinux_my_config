@@ -30,7 +30,7 @@ run "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 
 run "numlockx on"
 
-run "conky -c $HOME/.config/dwm/conky/system-overview"
+run "conky -c $HOME/.config/dwm/conky/system-overview" &
 
 feh --bg-fill --randomize ~/Pictures/wallpapers/* &
 

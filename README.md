@@ -18,6 +18,12 @@
 
 
 --- 
+
+### 14 Nov 2026 
+> update `bashrc,zshrc` to use a very similar config.
+> file name `shell_shared_config_patch_v4.sh` 
+
+
 ### 5 Aug 2026 
 > to get nvim as an editor put 
 
