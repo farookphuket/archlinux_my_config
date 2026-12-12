@@ -7,7 +7,6 @@ function run() {
 }
 
 
-
 run "pa-applet"
 
 run "nm-applet"
@@ -30,7 +29,7 @@ run "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 
 run "numlockx on"
 
-run "conky -c $HOME/.config/dwm/conky/system-overview" &
+run conky -c "$HOME/.config/dwm/conky/system-overview"
 
 feh --bg-fill --randomize ~/Pictures/wallpapers/* &
 
@@ -43,6 +42,6 @@ sxhkd -c ~/.config/dwm/sxhkd/sxhkdrc &
 
 # for my laptop Asus last update 25 Aug 2022 only
 # please check the file ~/.config/dwm/scripts/2screens.sh
-# run ~/.config/dwm/scripts/2screens.sh &
+run ~/.config/dwm/scripts/2screens.sh &
 
-run ~/.config/dwm/scripts/2left_screens.sh &
+# run ~/.config/dwm/scripts/2left_screens.sh &
